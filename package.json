@@ -21,7 +21,7 @@
   "devDependencies": {
     "@types/chrome": "0.0.127",
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.9.1",
+    "eslint": "^10.16.0",
     "globals": "^17.11.0"
   }
 }
